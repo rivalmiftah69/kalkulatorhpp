@@ -1,0 +1,696 @@
+{
+  "categories": [
+    "Ikan Air Tawar",
+    "Ikan Laut",
+    "Sea Food",
+    "Ayam",
+    "Tahu & Tempe Mix"
+  ],
+  "seasonings": [
+    {
+      "id": "s-baput",
+      "name": "Bawang Putih",
+      "purchasePrice": 38000,
+      "purchaseQty": 1000,
+      "unit": "gr"
+    },
+    {
+      "id": "s-bamer",
+      "name": "Bawang Merah",
+      "purchasePrice": 40000,
+      "purchaseQty": 1000,
+      "unit": "gr"
+    },
+    {
+      "id": "s-kunyit",
+      "name": "Kunyit",
+      "purchasePrice": 16000,
+      "purchaseQty": 1000,
+      "unit": "gr"
+    },
+    {
+      "id": "s-jahe",
+      "name": "Jahe",
+      "purchasePrice": 28000,
+      "purchaseQty": 1000,
+      "unit": "gr"
+    },
+    {
+      "id": "s-lengkuas",
+      "name": "Lengkuas",
+      "purchasePrice": 14000,
+      "purchaseQty": 1000,
+      "unit": "gr"
+    },
+    {
+      "id": "s-ketumbar",
+      "name": "Ketumbar",
+      "purchasePrice": 32000,
+      "purchaseQty": 1000,
+      "unit": "gr"
+    },
+    {
+      "id": "s-garam",
+      "name": "Garam",
+      "purchasePrice": 12000,
+      "purchaseQty": 1000,
+      "unit": "gr"
+    },
+    {
+      "id": "s-kaldu",
+      "name": "Kaldu Jamur / Penyedap",
+      "purchasePrice": 45000,
+      "purchaseQty": 1000,
+      "unit": "gr"
+    },
+    {
+      "id": "s-sereh",
+      "name": "Sereh & Daun Salam",
+      "purchasePrice": 15000,
+      "purchaseQty": 1000,
+      "unit": "gr"
+    }
+  ],
+  "extraCosts": [
+    {
+      "id": "ec-vacuum",
+      "name": "Plastik Vacuum",
+      "costPerPack": 650,
+      "showCol": true
+    },
+    {
+      "id": "ec-stiker",
+      "name": "Stiker Label",
+      "costPerPack": 350,
+      "showCol": true
+    },
+    {
+      "id": "ec-tenaga",
+      "name": "Tenaga & Gas",
+      "costPerPack": 1000,
+      "showCol": true
+    }
+  ],
+  "presets": [
+    {
+      "id": "p-nila",
+      "name": "Bumbu Nila",
+      "items": [
+        {
+          "seasoningId": "s-baput",
+          "usagePerKg": 25
+        },
+        {
+          "seasoningId": "s-kunyit",
+          "usagePerKg": 15
+        },
+        {
+          "seasoningId": "s-ketumbar",
+          "usagePerKg": 10
+        },
+        {
+          "seasoningId": "s-garam",
+          "usagePerKg": 15
+        },
+        {
+          "seasoningId": "s-kaldu",
+          "usagePerKg": 8
+        }
+      ]
+    },
+    {
+      "id": "p-ikan",
+      "name": "Bumbu Ikan Umum",
+      "items": [
+        {
+          "seasoningId": "s-baput",
+          "usagePerKg": 20
+        },
+        {
+          "seasoningId": "s-kunyit",
+          "usagePerKg": 12
+        },
+        {
+          "seasoningId": "s-jahe",
+          "usagePerKg": 8
+        },
+        {
+          "seasoningId": "s-garam",
+          "usagePerKg": 15
+        }
+      ]
+    },
+    {
+      "id": "p-ayam",
+      "name": "Bumbu Ayam Ungkep",
+      "items": [
+        {
+          "seasoningId": "s-baput",
+          "usagePerKg": 30
+        },
+        {
+          "seasoningId": "s-bamer",
+          "usagePerKg": 20
+        },
+        {
+          "seasoningId": "s-kunyit",
+          "usagePerKg": 15
+        },
+        {
+          "seasoningId": "s-lengkuas",
+          "usagePerKg": 20
+        },
+        {
+          "seasoningId": "s-ketumbar",
+          "usagePerKg": 12
+        },
+        {
+          "seasoningId": "s-garam",
+          "usagePerKg": 16
+        },
+        {
+          "seasoningId": "s-sereh",
+          "usagePerKg": 15
+        }
+      ]
+    },
+    {
+      "id": "p-tahu",
+      "name": "Bumbu Tahu/Tempe",
+      "items": [
+        {
+          "seasoningId": "s-baput",
+          "usagePerKg": 18
+        },
+        {
+          "seasoningId": "s-ketumbar",
+          "usagePerKg": 10
+        },
+        {
+          "seasoningId": "s-kunyit",
+          "usagePerKg": 8
+        },
+        {
+          "seasoningId": "s-garam",
+          "usagePerKg": 14
+        }
+      ]
+    }
+  ],
+  "priceTiers": [
+    {
+      "id": "tier-b2b",
+      "name": "Distributor / B2B",
+      "defaultMarkup": 25
+    },
+    {
+      "id": "tier-retail",
+      "name": "Harga Retail / Offline",
+      "defaultMarkup": 50
+    },
+    {
+      "id": "tier-reseller",
+      "name": "Reseller",
+      "defaultMarkup": 35
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-1",
+      "name": "Ikan Nila Merah Marinasi",
+      "variantLabel": "Per Ekor 500 Gram",
+      "variantNote": "",
+      "category": "Ikan Air Tawar",
+      "pricePerKg": 34000,
+      "sizePerKg": 2,
+      "packSize": 1,
+      "seasonings": [
+        {
+          "seasoningId": "s-baput",
+          "usagePerKg": 25
+        },
+        {
+          "seasoningId": "s-kunyit",
+          "usagePerKg": 15
+        },
+        {
+          "seasoningId": "s-ketumbar",
+          "usagePerKg": 10
+        },
+        {
+          "seasoningId": "s-garam",
+          "usagePerKg": 15
+        },
+        {
+          "seasoningId": "s-kaldu",
+          "usagePerKg": 8
+        }
+      ],
+      "extraCostIds": [
+        "ec-vacuum",
+        "ec-stiker",
+        "ec-tenaga"
+      ],
+      "sellingPrice": 37000,
+      "tierPrices": {
+        "tier-b2b": 30000,
+        "tier-retail": 37000,
+        "tier-reseller": 33500
+      }
+    },
+    {
+      "id": "prod-2",
+      "name": "Ikan Nila Merah Marinasi",
+      "variantLabel": "Per Pack isi 2 300-350 Gram",
+      "variantNote": "",
+      "category": "Ikan Air Tawar",
+      "pricePerKg": 34000,
+      "sizePerKg": 6,
+      "packSize": 2,
+      "seasonings": [
+        {
+          "seasoningId": "s-baput",
+          "usagePerKg": 25
+        },
+        {
+          "seasoningId": "s-kunyit",
+          "usagePerKg": 15
+        },
+        {
+          "seasoningId": "s-ketumbar",
+          "usagePerKg": 10
+        },
+        {
+          "seasoningId": "s-garam",
+          "usagePerKg": 15
+        },
+        {
+          "seasoningId": "s-kaldu",
+          "usagePerKg": 8
+        }
+      ],
+      "extraCostIds": [
+        "ec-vacuum",
+        "ec-stiker",
+        "ec-tenaga"
+      ],
+      "sellingPrice": 29000,
+      "tierPrices": {
+        "tier-b2b": 24000,
+        "tier-retail": 29000,
+        "tier-reseller": 26500
+      }
+    },
+    {
+      "id": "prod-3",
+      "name": "Ikan Nila Hitam Marinasi",
+      "variantLabel": "Per Ekor 500 Gram",
+      "variantNote": "",
+      "category": "Ikan Air Tawar",
+      "pricePerKg": 33000,
+      "sizePerKg": 2,
+      "packSize": 1,
+      "seasonings": [
+        {
+          "seasoningId": "s-baput",
+          "usagePerKg": 25
+        },
+        {
+          "seasoningId": "s-kunyit",
+          "usagePerKg": 15
+        },
+        {
+          "seasoningId": "s-ketumbar",
+          "usagePerKg": 10
+        },
+        {
+          "seasoningId": "s-garam",
+          "usagePerKg": 15
+        },
+        {
+          "seasoningId": "s-kaldu",
+          "usagePerKg": 8
+        }
+      ],
+      "extraCostIds": [
+        "ec-vacuum",
+        "ec-stiker",
+        "ec-tenaga"
+      ],
+      "sellingPrice": 37000,
+      "tierPrices": {
+        "tier-b2b": 30000,
+        "tier-retail": 37000,
+        "tier-reseller": 33500
+      }
+    },
+    {
+      "id": "prod-4",
+      "name": "Ikan Lele",
+      "variantLabel": "Per Pack isi 4 500 Gram",
+      "variantNote": "",
+      "category": "Ikan Air Tawar",
+      "pricePerKg": 26000,
+      "sizePerKg": 8,
+      "packSize": 4,
+      "seasonings": [
+        {
+          "seasoningId": "s-baput",
+          "usagePerKg": 20
+        },
+        {
+          "seasoningId": "s-kunyit",
+          "usagePerKg": 12
+        },
+        {
+          "seasoningId": "s-jahe",
+          "usagePerKg": 8
+        },
+        {
+          "seasoningId": "s-garam",
+          "usagePerKg": 15
+        }
+      ],
+      "extraCostIds": [
+        "ec-vacuum",
+        "ec-stiker",
+        "ec-tenaga"
+      ],
+      "sellingPrice": 27000,
+      "tierPrices": {
+        "tier-b2b": 22000,
+        "tier-retail": 27000,
+        "tier-reseller": 24500
+      }
+    },
+    {
+      "id": "prod-5",
+      "name": "Ikan Gurame Marinasi",
+      "variantLabel": "Per Ekor 500 Gram",
+      "variantNote": "",
+      "category": "Ikan Air Tawar",
+      "pricePerKg": 54000,
+      "sizePerKg": 2,
+      "packSize": 1,
+      "seasonings": [
+        {
+          "seasoningId": "s-baput",
+          "usagePerKg": 20
+        },
+        {
+          "seasoningId": "s-kunyit",
+          "usagePerKg": 12
+        },
+        {
+          "seasoningId": "s-jahe",
+          "usagePerKg": 8
+        },
+        {
+          "seasoningId": "s-garam",
+          "usagePerKg": 15
+        }
+      ],
+      "extraCostIds": [
+        "ec-vacuum",
+        "ec-stiker",
+        "ec-tenaga"
+      ],
+      "sellingPrice": 52000,
+      "tierPrices": {
+        "tier-b2b": 42000,
+        "tier-retail": 52000,
+        "tier-reseller": 47000
+      }
+    },
+    {
+      "id": "prod-6",
+      "name": "Ikan Kembung Marinasi",
+      "variantLabel": "Per Pack isi 4 500 Gram",
+      "variantNote": "",
+      "category": "Ikan Laut",
+      "pricePerKg": 48000,
+      "sizePerKg": 8,
+      "packSize": 4,
+      "seasonings": [
+        {
+          "seasoningId": "s-baput",
+          "usagePerKg": 20
+        },
+        {
+          "seasoningId": "s-kunyit",
+          "usagePerKg": 12
+        },
+        {
+          "seasoningId": "s-jahe",
+          "usagePerKg": 8
+        },
+        {
+          "seasoningId": "s-garam",
+          "usagePerKg": 15
+        }
+      ],
+      "extraCostIds": [
+        "ec-vacuum",
+        "ec-stiker",
+        "ec-tenaga"
+      ],
+      "sellingPrice": 50000,
+      "tierPrices": {
+        "tier-b2b": 41000,
+        "tier-retail": 50000,
+        "tier-reseller": 45500
+      }
+    },
+    {
+      "id": "prod-7",
+      "name": "Udang Vaname",
+      "variantLabel": "Per Cup 300 Gram",
+      "variantNote": "",
+      "category": "Sea Food",
+      "pricePerKg": 88000,
+      "sizePerKg": 3.33,
+      "packSize": 1,
+      "seasonings": [
+        {
+          "seasoningId": "s-baput",
+          "usagePerKg": 20
+        },
+        {
+          "seasoningId": "s-kunyit",
+          "usagePerKg": 12
+        },
+        {
+          "seasoningId": "s-jahe",
+          "usagePerKg": 8
+        },
+        {
+          "seasoningId": "s-garam",
+          "usagePerKg": 15
+        }
+      ],
+      "extraCostIds": [
+        "ec-vacuum",
+        "ec-stiker",
+        "ec-tenaga"
+      ],
+      "sellingPrice": 61000,
+      "tierPrices": {
+        "tier-b2b": 50000,
+        "tier-retail": 61000,
+        "tier-reseller": 55500
+      }
+    },
+    {
+      "id": "prod-8",
+      "name": "Sayap Ayam Ungkep",
+      "variantLabel": "Per Pack isi 5 500 Gram",
+      "variantNote": "",
+      "category": "Ayam",
+      "pricePerKg": 36000,
+      "sizePerKg": 10,
+      "packSize": 5,
+      "seasonings": [
+        {
+          "seasoningId": "s-baput",
+          "usagePerKg": 30
+        },
+        {
+          "seasoningId": "s-bamer",
+          "usagePerKg": 20
+        },
+        {
+          "seasoningId": "s-kunyit",
+          "usagePerKg": 15
+        },
+        {
+          "seasoningId": "s-lengkuas",
+          "usagePerKg": 20
+        },
+        {
+          "seasoningId": "s-ketumbar",
+          "usagePerKg": 12
+        },
+        {
+          "seasoningId": "s-garam",
+          "usagePerKg": 16
+        },
+        {
+          "seasoningId": "s-sereh",
+          "usagePerKg": 15
+        }
+      ],
+      "extraCostIds": [
+        "ec-vacuum",
+        "ec-stiker",
+        "ec-tenaga"
+      ],
+      "sellingPrice": 37000,
+      "tierPrices": {
+        "tier-b2b": 30000,
+        "tier-retail": 37000,
+        "tier-reseller": 33500
+      }
+    },
+    {
+      "id": "prod-9",
+      "name": "Dada Ayam Ungkep",
+      "variantLabel": "Per Pack isi 5 500 Gram",
+      "variantNote": "",
+      "category": "Ayam",
+      "pricePerKg": 38000,
+      "sizePerKg": 10,
+      "packSize": 5,
+      "seasonings": [
+        {
+          "seasoningId": "s-baput",
+          "usagePerKg": 30
+        },
+        {
+          "seasoningId": "s-bamer",
+          "usagePerKg": 20
+        },
+        {
+          "seasoningId": "s-kunyit",
+          "usagePerKg": 15
+        },
+        {
+          "seasoningId": "s-lengkuas",
+          "usagePerKg": 20
+        },
+        {
+          "seasoningId": "s-ketumbar",
+          "usagePerKg": 12
+        },
+        {
+          "seasoningId": "s-garam",
+          "usagePerKg": 16
+        },
+        {
+          "seasoningId": "s-sereh",
+          "usagePerKg": 15
+        }
+      ],
+      "extraCostIds": [
+        "ec-vacuum",
+        "ec-stiker",
+        "ec-tenaga"
+      ],
+      "sellingPrice": 37000,
+      "tierPrices": {
+        "tier-b2b": 30000,
+        "tier-retail": 37000,
+        "tier-reseller": 33500
+      }
+    },
+    {
+      "id": "prod-10",
+      "name": "Paha Atas Ayam Ungkep",
+      "variantLabel": "Per Pack isi 4 500 Gram",
+      "variantNote": "",
+      "category": "Ayam",
+      "pricePerKg": 38000,
+      "sizePerKg": 8,
+      "packSize": 4,
+      "seasonings": [
+        {
+          "seasoningId": "s-baput",
+          "usagePerKg": 30
+        },
+        {
+          "seasoningId": "s-bamer",
+          "usagePerKg": 20
+        },
+        {
+          "seasoningId": "s-kunyit",
+          "usagePerKg": 15
+        },
+        {
+          "seasoningId": "s-lengkuas",
+          "usagePerKg": 20
+        },
+        {
+          "seasoningId": "s-ketumbar",
+          "usagePerKg": 12
+        },
+        {
+          "seasoningId": "s-garam",
+          "usagePerKg": 16
+        },
+        {
+          "seasoningId": "s-sereh",
+          "usagePerKg": 15
+        }
+      ],
+      "extraCostIds": [
+        "ec-vacuum",
+        "ec-stiker",
+        "ec-tenaga"
+      ],
+      "sellingPrice": 38000,
+      "tierPrices": {
+        "tier-b2b": 31000,
+        "tier-retail": 38000,
+        "tier-reseller": 34500
+      }
+    },
+    {
+      "id": "prod-11",
+      "name": "Tahu & Tempe Ungkep",
+      "variantLabel": "Per Pack 2 Tahu & 3 Tempe",
+      "variantNote": "",
+      "category": "Tahu & Tempe Mix",
+      "pricePerKg": 16000,
+      "sizePerKg": 4,
+      "packSize": 1,
+      "seasonings": [
+        {
+          "seasoningId": "s-baput",
+          "usagePerKg": 18
+        },
+        {
+          "seasoningId": "s-ketumbar",
+          "usagePerKg": 10
+        },
+        {
+          "seasoningId": "s-kunyit",
+          "usagePerKg": 8
+        },
+        {
+          "seasoningId": "s-garam",
+          "usagePerKg": 14
+        }
+      ],
+      "extraCostIds": [
+        "ec-vacuum",
+        "ec-stiker",
+        "ec-tenaga"
+      ],
+      "sellingPrice": 10000,
+      "tierPrices": {
+        "tier-b2b": 8000,
+        "tier-retail": 10000,
+        "tier-reseller": 9000
+      }
+    }
+  ]
+}
